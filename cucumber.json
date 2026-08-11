@@ -1,0 +1,13 @@
+{
+  "default": {
+    "paths": ["features/**/*.feature"],
+    "require": ["support/**/*.js", "features/step_definitions/**/*.js"],
+    "format": [
+      "progress",
+      "json:cucumber_report.json"
+    ],
+    "formatOptions": {
+      "snippetInterface": "async-await"
+    }
+  }
+}

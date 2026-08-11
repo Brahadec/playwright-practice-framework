@@ -1,0 +1,146 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-functionality;data-driven-login-test",
+        "keyword": "Scenario Outline",
+        "line": 10,
+        "name": "Data driven login test",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 579103750
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 5316651625
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am on the login page",
+            "match": {
+              "location": "features/step_definitions/login.steps.js:7"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1656752000
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I enter username \"tomsmith\" and password \"SuperSecretPassword!\"",
+            "match": {
+              "location": "features/step_definitions/login.steps.js:12"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 21344959
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "I should see the message \"Welcome to the Secure Area\"",
+            "match": {
+              "location": "features/step_definitions/login.steps.js:17"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 66121333
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;data-driven-login-test",
+        "keyword": "Scenario Outline",
+        "line": 11,
+        "name": "Data driven login test",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 317943416
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 13183405624
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am on the login page",
+            "match": {
+              "location": "features/step_definitions/login.steps.js:7"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1821852499
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I enter username \"tomsmith\" and password \"WrongPassword!\"",
+            "match": {
+              "location": "features/step_definitions/login.steps.js:12"
+            }
+          },
+          {
+            "result": {
+              "status": "failed",
+              "duration": 5009899042,
+              "error_message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('body')\nTimeout: 5000ms\n\u001b[32m- Expected substring  -  1\u001b[39m\n\u001b[31m+ Received string     + 51\u001b[39m\n\n\u001b[32m- Your username is invalid!\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m          \u001b[49m\u001b[39m\n\u001b[31m+             Your password is invalid!\u001b[39m\n\u001b[31m+             ×\u001b[39m\n\u001b[31m+ \u001b[43m          \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+   Login Page\u001b[39m\n\u001b[31m+   This is where you can log into the secure area. Enter tomsmith for the username and SuperSecretPassword! for the password. If the information is wrong you should see error messages.\u001b[39m\n\u001b[31m+ \u001b[43m  \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m     \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+         Username\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+         Password\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+        Login\u001b[39m\n\u001b[31m+ \u001b[43m  \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m        \u001b[49m\u001b[39m\n\u001b[31m+         Powered by Elemental Selenium\u001b[39m\n\u001b[31m+ \u001b[43m      \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m    \u001b[49m\u001b[39m\n\u001b[31m+ \u001b[43m  \u001b[49m\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"to.have.text\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('body')\u001b[22m\n\u001b[2m    14 × locator resolved to <body>…</body>\u001b[22m\n\u001b[2m       - unexpected value \"\u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m          \u001b[22m\n\u001b[2m            Your password is invalid!\u001b[22m\n\u001b[2m            ×\u001b[22m\n\u001b[2m          \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m  Login Page\u001b[22m\n\u001b[2m  This is where you can log into the secure area. Enter tomsmith for the username and SuperSecretPassword! for the password. If the information is wrong you should see error messages.\u001b[22m\n\u001b[2m  \u001b[22m\n\u001b[2m     \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m        Username\u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m        Password\u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m       Login\u001b[22m\n\u001b[2m  \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m        \u001b[22m\n\u001b[2m        Powered by Elemental Selenium\u001b[22m\n\u001b[2m      \u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m  \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\"\u001b[22m\n\n    at captureRawStack (/Users/ardramathangi/practise_2/node_modules/playwright-core/lib/coreBundle.js:9681:17)\n    at callMatcherAsStep (/Users/ardramathangi/practise_2/node_modules/playwright/lib/matchers/expect.js:13310:57)\n    at Object.toContainText (/Users/ardramathangi/practise_2/node_modules/playwright/lib/matchers/expect.js:13300:23)\n    at World.<anonymous> (/Users/ardramathangi/practise_2/features/step_definitions/login.steps.js:18:43)"
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "I should see the message \"Your username is invalid!\"",
+            "match": {
+              "location": "features/step_definitions/login.steps.js:17"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 62987916
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "login-functionality",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login functionality",
+    "tags": [],
+    "uri": "features/step_definitions/login.feature"
+  }
+]
